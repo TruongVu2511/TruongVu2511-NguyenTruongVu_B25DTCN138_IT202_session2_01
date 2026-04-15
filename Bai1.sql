@@ -1,0 +1,6 @@
+CREATE TABLE Products (
+    ID INT AUTO_INCREMENT PRIMARY KEY,
+    ProductName VARCHAR(100) NOT NULL,
+    Price INT NOT NULL,
+    Description VARCHAR(500)
+);
